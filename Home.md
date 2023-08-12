@@ -12,25 +12,48 @@ https://docs.google.com/presentation/d/1El1vmlMPA_OhXAoWWQkDAgxWeXbcMwKW/edit?us
   - 邪魔をしていたのではなく、将軍ドラゴンのことを考えてのことだったというオチです
 
 # アート制作手順
-- キービジュアルやステージ、キャラクターを優先度を付けて作っていきたいです
-
-## キャラクター
-- 片桐先生のセミナーで習ったことを忘れないように、優先して実施したいです
-- 入門書の数が多いZbrushを触ってみてキャラを作るのを最初のステップとします
-- 動画教材を中心に見ながら、将軍ドラゴンを作り始めてみます
-- 彫刻セミナーで聞いた、色々な写真を加工して組み合わせてつくる方法で3Dの元を作れないかも別途検討します
-- 人間のキャラクターを作る場合は、Character Creatorを使用します
-
-## コンセプトアート
-- 本来はアーティストの方に頼みたいのですが、費用が限られるため以下のいずれかの方法を取ります
-  - 絵を練習して自分でキービジュアルを描く
-  - 生成AIを詳しく学んで出力する
-  - フォトバッシュでコンセプトを作る方法を教育サービスで教えてもらう https://amzn.asia/d/arnBHBc
-- https://school.dhw.co.jp/course/cgvfx/contents/w_conceptart.html
--https://tutorials.cgworld.jp/set/1181?from_category_id=57
+- 人にお願いするのが早いですが、長期的にゲームを作っていく上では自分で2D、3Dができた方が良いので学びます
 
 ## ステージ
-- "Blenderで作るサイバーパンクアニメーション"をまず作って、その後に江戸要素を足します
+- デザイン
+  - サイバーパンクな江戸城・城下町を絵でデザインします
+    - 『日本の城と城下町』の本を参考にします
+  - MENTAでデザインできるようになるまでを学びます https://menta.work/plan/4250?ref=
+- 3Dモデル制作
+  - "Blenderで作るサイバーパンクアニメーション"を実行してみて、その後MENTAで指導を受けてステージを制作していきます https://menta.work/plan/3172
+
+## キャラクター
+- デザイン
+  - ボスのドラゴンの将軍及び主人公を絵でデザインします
+    - ドラゴンの将軍はSkyrimのアルゴニアンを参考にします
+    - 主人公はCharacter Creatorで作ってみたものを参考にします
+    - デザインするのは主に衣装になります
+  - MENTAでデザインできるようになるまでを学びます https://menta.work/plan/4250?ref=
+- 3Dモデル制作
+  - ドラゴン将軍はデザインを元に、入門書の数が多いZbrushで制作します
+  - 指導はMENTAで受けます https://menta.work/plan/3172
+  - 人間のキャラクターを作る場合は、Character Creatorを使用します
+
+### 参考画像
+- ドラゴンの将軍の参考
+![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/9dc1690c-b769-4f1a-96a6-e85319dcb9b1)
+![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/ed9aed09-e2b6-4f2b-b0b8-2c52cd7e94f8)
+
+## 武器
+- デザイン
+  - ドラゴンの将軍及び主人公の武器を絵でデザインします
+  - MENTAでデザインできるようになるまでを学びます https://menta.work/plan/4250?ref=
+- 3Dモデル制作
+  - ★モデリングの教材は別途探します。見つからなければMENTAで指導を受けます https://menta.work/plan/3172
+
+## コンセプトアート
+- 上記のデザインが終わったらMENTAで指導を受けつつ制作します
+- コンセプトアートに特化したWeb教材もありますが、指導はありません https://tutorials.cgworld.jp/set/1181?from_category_id=57
+
+### 参考画像
+- 構図の参考
+  - 瓦礫の辺りに刀を構えた主人公の後ろ姿で、真ん中の男の辺りにボス、後ろの建物が江戸城 https://www.pinterest.jp/pin/819092250992562720/
+![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/08f29f7c-ee04-488a-be97-a77b5411fd2e)
 
 # サウンド制作手順
 - アートより後の優先順位となります
