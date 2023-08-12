@@ -55,8 +55,8 @@ https://docs.google.com/presentation/d/1El1vmlMPA_OhXAoWWQkDAgxWeXbcMwKW/edit?us
   - 瓦礫の辺りに刀を構えた主人公の後ろ姿で、真ん中の男の辺りにボス、後ろの建物が江戸城 https://www.pinterest.jp/pin/819092250992562720/
 ![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/08f29f7c-ee04-488a-be97-a77b5411fd2e)
 
-## 練習手順
-### イラスト
+# アート練習手順
+## イラスト
 - 以下の基礎練習を1時間のうち最初の15分行い、下のよりレベルの高い練習に移ります
   - 線や丸の練習をする
   - 箱・球体・円柱の線画をフリーハンドで描けるようになる
