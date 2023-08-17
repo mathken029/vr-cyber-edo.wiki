@@ -102,5 +102,7 @@ https://docs.google.com/presentation/d/1El1vmlMPA_OhXAoWWQkDAgxWeXbcMwKW/edit?us
   - 適切な着色を行う（適切とは？）
 
 # モーションの作成のために必要な要素の分解
-
+- 模造刀を買う
+  - https://www.youtube.com/watch?v=5mUlRUxoHak
+  - https://www.youtube.com/watch?v=nSHiYPPnK5w
 - 剣戟アクションが中心になるので、技斗の中でも殺陣をできるようになります
