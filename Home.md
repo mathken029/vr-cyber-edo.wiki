@@ -55,6 +55,11 @@ https://docs.google.com/presentation/d/1El1vmlMPA_OhXAoWWQkDAgxWeXbcMwKW/edit?us
   - 瓦礫の辺りに刀を構えた主人公の後ろ姿で、真ん中の男の辺りにボス、後ろの建物が江戸城 https://www.pinterest.jp/pin/819092250992562720/
 ![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/08f29f7c-ee04-488a-be97-a77b5411fd2e)
 
+- 城の参考
+  - 江戸城をベースにします https://www.kunaicho.go.jp/event/higashigyoen/img/edojou.jpg
+<img width="640" alt="image" src="https://github.com/mathken029/vr-cyber-edo/assets/11295237/c6e7e677-7afb-422b-bdc4-5cbb4b16299f">
+
+
 # アート練習手順
 ## イラスト
 - 以下の基礎練習を1時間のうち最初の15分行い、下のよりレベルの高い練習に移ります
