@@ -54,6 +54,9 @@ https://docs.google.com/presentation/d/1El1vmlMPA_OhXAoWWQkDAgxWeXbcMwKW/edit?us
 - 構図の参考
   - 瓦礫の辺りに刀を構えた主人公の後ろ姿で、真ん中の男の辺りにボス、後ろの建物が江戸城 https://www.pinterest.jp/pin/819092250992562720/
 ![image](https://github.com/mathken029/vr-cyber-edo/assets/11295237/08f29f7c-ee04-488a-be97-a77b5411fd2e)
+  - https://www.pinterest.jp/pin/250442429271953289/
+  - https://www.pinterest.jp/pin/1127307350458067503/
+  - https://www.pinterest.jp/pin/823947694340409597/
 
 - 城の参考
   - 江戸城をベースにします https://www.kunaicho.go.jp/event/higashigyoen/img/edojou.jpg
